@@ -16,6 +16,6 @@
 
 ### Available Features
 
-* [RNG Service](##-RNG-Service)
-* [Channel Binding](##-Channel-Binding)
-* [Global Constants](##-Global-Constants)
+* [RNG Service](https://github.com/VuongRon/TsushoBot/wiki/RNG-Service)
+* [Channel Binding](https://github.com/VuongRon/TsushoBot/wiki/Channel-Binding)
+* [Global Constants](https://github.com/VuongRon/TsushoBot/wiki/Global-Constants)
