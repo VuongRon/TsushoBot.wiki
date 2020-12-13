@@ -13,9 +13,3 @@
 * !whitelist - Adds or removes the `whitelisted` flag from a user. Only executable by moderators in a server's text channel.
 
 ---
-
-### Available Features
-
-* [RNG Service](https://github.com/VuongRon/TsushoBot/wiki/RNG-Service)
-* [Channel Binding](https://github.com/VuongRon/TsushoBot/wiki/Channel-Binding)
-* [Global Constants](https://github.com/VuongRon/TsushoBot/wiki/Global-Constants)
