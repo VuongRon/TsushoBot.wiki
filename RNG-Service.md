@@ -1,5 +1,3 @@
-## RNG Service
-
 A collection of various randomizer functions:
 
 ```js
