@@ -1,5 +1,3 @@
-### Available commands
-
 * !8ball - Answers questions.
 * !alk - Posts a random Alkaizer (approved link resource from the database).
 * !cheems - Cheemsburger.
