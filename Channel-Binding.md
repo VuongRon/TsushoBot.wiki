@@ -1,5 +1,3 @@
-## Channel Binding
-
 Channel Binding Service helps avoiding the clutter in general channels. You don't have to create and assign special roles for each command. By default, each new command will be available in every channel. Presence in the `.env` will automatically handle the binding for the specified command
 
 ```
