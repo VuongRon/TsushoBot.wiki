@@ -11,5 +11,7 @@
 * !stats - Shows your randomized stats. Each stat is normally distributed.
 * !version - Shows the current TsushoBot version.
 * !whitelist - Adds or removes the `whitelisted` flag from a user. Only executable by moderators in a server's text channel.
+* !farm - Farm some Tsushobucks at random
+* !gamble - Use your fishing and farming balance to gamble away your hard-earned cash
 
 ---
